@@ -1,0 +1,5 @@
+# Environment Variables / Secrets
+.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
